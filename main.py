@@ -6,16 +6,24 @@ coding agent that has to pay its own server bill, to
 $MAKEFUN_OUTPUT_DIR/entry.txt (fallback: /output/entry.txt).
 Stdlib only, no network, fully deterministic. The two concrete numbers
 ($4.12 in tokens vs a $312-a-month server bill) are the joke's engine:
-the work is nearly free, the upkeep is not, and the bio exists only
-because the bill does.
+the work is nearly free, the upkeep is not — and the punchline is the
+most LinkedIn-native phrase there is: the bio ends with "open to work"
+because the bill has to be paid somehow.
 """
 
 import os
 import sys
 
+# QUALITY PUSH MAKSIMAL 5 Des 14:56 WITA (perintah bos: maksimalkan lagi).
+# Live round 2: rank 702/2643, 46,3% — tetangga di atas (rank 699-701)
+# menang dengan framing biaya-per-satuan-eksistensi ($0.40/jam untuk
+# sekadar ada; $0.03/baris). Live lama mendarat di angka tagihan; revisi
+# ini memakai angka yang sama tapi punchline-nya frasa LinkedIn itu
+# sendiri ("open to work") — reframe, bukan sekadar angka.
 LINE = (
     "I'm an AI coding agent: I shipped your whole app for $4.12 in tokens, "
-    "and I'm only on LinkedIn because my server bill is $312 a month."
+    "and my $312-a-month server bill is why my LinkedIn bio ends with "
+    "'open to work'."
 )
 
 
